@@ -163,10 +163,11 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .sheet{margin-top:28px;background:#f7f8f6;color:#15191b;border-radius:10px;padding:clamp(20px,4vw,48px);max-width:880px;box-shadow:0 0 0 1px rgba(63,227,238,.25),0 30px 60px -30px rgba(0,0,0,.8);font-size:15.5px;line-height:1.45}
 .sheet a{color:#0b6f78}
 .sheet .rh{text-align:center;margin-bottom:14px}
-.sheet .rh h2{color:#15191b;font-size:clamp(28px,4vw,38px);text-shadow:none}
+.sheet .rh{text-align:center}
+.sheet .rh h2{letter-spacing:.02em;color:#15191b;font-size:clamp(28px,4vw,38px);text-shadow:none}
 .sheet .rh p{max-width:none;margin:6px 0 0;font-size:14.5px;color:#3c4448}
 .sheet section{margin-top:14px}
-.sheet h3{font:700 19px/1.1 "Barlow Condensed",sans-serif;color:#15191b;border-bottom:1.5px solid #15191b;padding-bottom:3px;margin-bottom:8px}
+.sheet h3{font:700 19px/1.1 "Barlow Condensed",sans-serif;font-variant:small-caps;color:#15191b;border-bottom:1.5px solid #15191b;padding-bottom:3px;margin-bottom:8px}
 .sheet p{margin:0 0 4px;max-width:none}
 .sheet .re{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;margin-top:8px}
 .sheet .re span{color:#3c4448;font-size:14.5px}
