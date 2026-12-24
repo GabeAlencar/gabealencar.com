@@ -184,6 +184,18 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .rimg{width:min(360px,100%);border-radius:10px;margin-bottom:12px;aspect-ratio:4/3;object-fit:cover}
 
+/* contact form */
+.mailform{max-width:640px;margin:28px 0 32px;padding:clamp(20px,3vw,32px);background:rgba(11,18,21,.9);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;gap:8px}
+.mailform h2{font:700 30px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px}
+.mailform label{font-weight:600;font-size:15px;margin-top:8px}
+.mailform input,.mailform textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#081014;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;resize:vertical}
+.mailform input:focus,.mailform textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(63,227,238,.18)}
+.mailform [aria-invalid]{border-color:var(--amber)}
+.mf-err{color:var(--amber);margin:4px 0 0;font-size:15px}
+.mf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:12px}
+.mf-note{font-size:14px;color:var(--soft)}
+@media (max-width:640px){.mf-actions .btn{width:100%}}
+
 /* placeholders to fill before launch */
 .fill{background:rgba(242,207,91,.12);outline:1.5px dashed var(--amber);outline-offset:0;border-radius:4px;padding:0 4px;color:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .layer.on .fill{background:rgba(2,16,20,.2);outline-color:#021014}
