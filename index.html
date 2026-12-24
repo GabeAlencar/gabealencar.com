@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabe Alencar</title>
+<meta name="claude:search" content="A personal homepage and engineering portfolio for a computer engineering student. A slow 3D animation of circuit traces, moving signals and floating wireframe chips drifts behind the page. It has separate pages for home with a computing-stack diagram, projects with photo galleries, experience, a one-page resume, about and contact, reached from a top menu. Near-black with cyan accents like an oscilloscope screen, in the style of a hardware engineer's portfolio or resume site.">
+<meta name="description" content="Gabe Alencar, computer engineering student at Harvey Mudd College. Embedded systems and RISC-V design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap">
+    <a class="mark logo" href="#home" aria-label="Gabe Alencar, home"><svg viewBox="0 0 86 48" aria-hidden="true"><g transform="translate(5 0) skewX(-8)"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M 31 11 C 27 4 13 4 9 14 C 5 23 8 40 20 40 C 27 40 32 35 32 28 L 32 25 L 23 25" stroke="#1f8f99" stroke-width="1.3" transform="translate(2.4 2.4)"/><path d="M 35 42 C 39 31 45 12 53 7 C 56 5 59 7 59 11 L 61 42" stroke="#1f8f99" stroke-width="1.3" transform="translate(2.4 2.4)"/><path d="M 39 29 C 47 25 57 27 66 24 C 70 23 73 21 76 21" stroke="#1f8f99" stroke-width="1.3" transform="translate(2.4 2.4)"/><path d="M 31 11 C 27 4 13 4 9 14 C 5 23 8 40 20 40 C 27 40 32 35 32 28 L 32 25 L 23 25" stroke="#3fe3ee" stroke-width="2.8"/><path d="M 35 42 C 39 31 45 12 53 7 C 56 5 59 7 59 11 L 61 42" stroke="#3fe3ee" stroke-width="2.8"/><path d="M 39 29 C 47 25 57 27 66 24 C 70 23 73 21 76 21" stroke="#3fe3ee" stroke-width="2.8"/><path d="M 6.5 22 L 2 22" stroke="#1f8f99" stroke-width="1.3"/><path d="M 61 42 L 66 42" stroke="#1f8f99" stroke-width="1.3"/><path d="M 76 21 L 80 21" stroke="#1f8f99" stroke-width="1.3"/></g><g fill="#05080a" stroke="#3fe3ee" stroke-width="1.5"><circle cx="31" cy="11" r="2.4"/><circle cx="23" cy="25" r="2.2"/><circle cx="35" cy="42" r="2.4"/><circle cx="2" cy="22" r="1.8"/><circle cx="66" cy="42" r="1.8"/><circle cx="80" cy="21" r="2"/></g><rect x="62.7" y="20.0" width="3.6" height="3.4" rx="0.8" fill="#f2cf5b" transform="rotate(-12 64.5 22.6)"/></g></svg></a>
+    <nav aria-label="Pages">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">Resume</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="view" data-view="home">
+<section class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <h1>Gabe Alencar</h1>
+      <p class="role">Engineering at Harvey Mudd College, graduating May 2027</p>
+      <p class="lede">I design digital hardware in SystemVerilog and build embedded systems in C and C++ with FPGAs and microcontrollers. I'm most interested in embedded systems and RISC-V design.</p>
+      <div class="btns">
+        <a class="btn main" href="#projects">See projects</a>
+        <a class="btn" href="#resume">View resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Where I work in the stack</h2>
+      <p>Computer architecture is a stack of layers, from the instruction set down to the copper. My projects cover every layer below the software, from RISC-V designs down to the boards they run on.</p>
+    </div>
+    <div class="layers" id="layers"></div>
+    <div class="legend"><span><i></i>Hands-on project work</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Explore</h2>
+    <div class="jump">
+      <a href="#projects"><b>Projects</b><span>An FPGA spectrogram, a pipelined RISC-V processor, an underwater robot and more</span></a>
+      <a href="#experience"><b>Experience</b><span>RISC-V test work, engineering clinics and research</span></a>
+      <a href="#resume"><b>Resume</b><span>One page: education, skills, experience and projects</span></a>
+      <a href="#about"><b>About</b><span>Background, skills and coursework</span></a>
+    </div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="projects">
+<section class="band pagehead">
+  <div class="wrap">
+    <h1 class="pt">Projects</h1>
+    <a class="lead-card" href="https://gabealencar.github.io/AVIPEe155/">
+      <img src="images/avipe-bench.jpg" alt="The AVIPE build on a lab bench: an e-paper display showing a spectrogram with a QR code drawn in sound, wired to the FPGA and microcontroller board" width="1206" height="1400">
+      <div>
+        <div class="kick">Featured project</div>
+        <h2>AVIPE: a live audio spectrogram on e-paper</h2>
+        <p>An FPGA runs a 512-point FFT on microphone audio every 20 ms, and an STM32 draws the result as a sweeping spectrogram on a 6-inch e-paper display.</p>
+        <span class="more">Read the full project on GitHub</span>
+      </div>
+    </a>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>More projects</h2>
+    <div class="projects" id="proj"></div>
+    <h2 style="margin-top:64px">Smaller builds</h2>
+    <div class="small" id="small"></div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="experience">
+<section class="band panel">
+  <div class="wrap">
+    <h1 class="pt">Experience and research</h1>
+    <div class="rlist">
+      <article class="ritem">
+        <div><h3>Clinic Team Lead</h3><div class="who">HRL Laboratories engineering clinic</div><div class="when">August 2026 to present</div></div>
+        <div>
+          <p>Developing a RISC-V processor for quantum computing: leading a 7-person team replacing QICK's custom qubit-control processor with a RISC-V system-on-chip on an RFSoC, and moving QICK's API and software stack to an open-source, RISC-Q-based development model.</p>
+        </div>
+      </article>
+      <article class="ritem">
+        <div><h3>Clay-Wolkin Fellow</h3><div class="who">Harvey Mudd College</div><div class="when">August 2026 to present</div></div>
+        <div>
+          <p>Writing architectural certification tests for the RISC-V debug extension in the official riscv-arch-test suite. Python generators emit the assembly tests, which are checked against reference models including Sail, Spike and Whisper.</p>
+          <p>Public work: <a href="https://github.com/riscv/riscv-arch-test/pull/2570">vector load and store combined access tests</a> (merged October 2026) and <a href="https://github.com/riscv/riscv-arch-test/pull/2944">cm.push and cm.pop combined access tests</a>.</p>
+        </div>
+      </article>
+      <article class="ritem">
+        <div><h3>Engineering clinic</h3><div class="who">Breker Verification Systems</div><div class="when">December 2025 to May 2026</div></div>
+        <div>
+          <p>Wrote automated C++ test cases for the RISC-V PMP and debug extensions, and built randomization models for the debug extension.</p>
+        </div>
+      </article>
+      <article class="ritem">
+        <div><h3>Undergraduate researcher</h3><div class="who">Harvey Mudd College</div><div class="when">January to December 2025</div></div>
+        <div>
+          <p>Built a drone-mounted, RFSoC-based transmitter and receiver for calibrating radio astronomy telescopes, including a vector network analyzer that ran on the FPGA, and sized the hexacopter's batteries in simulation for a predicted 17 to 21 minutes of hover with the payload.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="resume">
+<section class="band">
+  <div class="wrap">
+    <h1 class="pt">Resume</h1>
+    <div class="btns" style="margin-top:20px">
+      <a class="btn main" href="https://www.linkedin.com/in/gabe-alencar/">LinkedIn</a>
+    </div>
+    <article class="sheet" aria-label="Resume">
+      <div class="rh"><h2>Gabriel Alencar</h2><p><a href="https://www.linkedin.com/in/gabe-alencar/">linkedin.com/in/gabe-alencar</a> &nbsp;|&nbsp; <a href="https://github.com/GabeAlencar">github.com/GabeAlencar</a></p></div>
+      <section><h3>Education</h3>
+        <div class="re"><b>Harvey Mudd College, Claremont, CA</b><span>August 2023 to May 2027</span></div>
+        <p>B.S., Engineering &nbsp;|&nbsp; GPA 3.78 &nbsp;|&nbsp; Dean's List</p>
+        <p><b>Notable coursework:</b> Microprocessor Systems, SoC Design, Digital Electronics and Computer Design, Management of Technical Enterprise, Electronic and Magnetic Circuits and Devices, Principles of Computer Science, Advanced Systems I and II</p>
+        <div class="re"><b>Ransom Everglades School, Miami, FL</b><span>August 2019 to June 2023</span></div>
+      </section>
+      <section><h3>Skills</h3>
+        <p><b>Software:</b> C/C++, SystemVerilog, Git, Linux/bash, Python, Java, Altium/KiCad, MATLAB, Vivado, SEGGER, Radiant, ModelSim/Questa, Verilator/GTKWave, SpinalHDL, SolidWorks, LaTeX, Claude Code</p>
+        <p><b>Protocols:</b> AXI4, JTAG, SPI, UART, I2C, HTTPS, TCP/IP, USB, Ethernet</p>
+        <p><b>Hardware:</b> oscilloscope, logic analyzer, soldering, 3D printing, laser cutting, table saw, lathe, mill</p>
+        <p><b>Languages:</b> English (fluent), Portuguese (fluent), Spanish (advanced)</p>
+      </section>
+      <section><h3>Experience</h3>
+        <div class="re"><b>Clinic Team Lead, HRL Laboratories</b><span>August 2026 to present</span></div>
+        <ul><li>Leading a 7-person team replacing QICK's custom processor with a RISC-V SoC on an RFSoC.</li><li>Migrating QICK's existing API and software stack to an open-source, RISC-Q-based development model.</li></ul>
+        <div class="re"><b>Clay-Wolkin Fellow, Harvey Mudd College</b><span>August 2026 to present</span></div>
+        <ul><li>Developing RISC-V architectural compliance tests for the Sdtrig debug extension for RVI certification.</li><li>Writing Python test generators validated across reference models such as Sail, Spike and Whisper.</li></ul>
+        <div class="re"><b>Engineering Clinic, Breker Verification Systems</b><span>December 2025 to May 2026</span></div>
+        <ul><li>Engineered automated test cases in C++ to verify RISC-V PMP and debug extensions.</li><li>Implemented randomization models to validate the Sdtrig debug extension.</li></ul>
+        <div class="re"><b>Undergraduate Researcher, Harvey Mudd College</b><span>January 2025 to December 2025</span></div>
+        <ul><li>Built a drone-mounted RFSoC-based transmitter and receiver for radio astronomy telescope calibration.</li></ul>
+      </section>
+      <section><h3>Projects</h3>
+        <div class="re"><b>Pipelined RISC-V Processor</b><span>December 2025</span></div>
+        <ul><li>Designed and verified a 5-stage pipelined RV32I processor in SystemVerilog.</li><li>Implemented I, Zicntr, Zihpm and Zmmul extensions, performance counters and a BTFNT branch predictor.</li></ul>
+        <div class="re"><b>Custom E-Mountain Bike</b><span>July 2025</span></div>
+        <ul><li>Purchased and assembled components for an e-mountain bike capable of 50 mph speeds.</li></ul>
+        <div class="re"><b>Bluetooth Speaker Adapter</b><span>May 2025</span></div>
+        <ul><li>Designed and built an ESP32-based protoboard with an external DAC for full 24-bit Bluetooth audio.</li></ul>
+        <div class="re"><b>Underwater ROV</b><span>January 2025 to April 2025</span></div>
+        <ul><li>Designed custom circuitry and programmed an EKF for P-control depth hold on a Teensy ROV.</li></ul>
+      </section>
+      <section><h3>Co-curricular activities</h3>
+        <div class="re"><b>Student Athlete (Wide Receiver), Claremont-Mudd-Scripps Division III Football</b><span>2023 to 2026</span></div>
+      </section>
+    </article>
+    <p class="note">This web version leaves out your phone number.</p>
+  </div>
+</section>
+</div>
+<div class="view" data-view="about">
+<section class="band about">
+  <div class="wrap">
+    <div class="portrait"><img src="images/headshot.jpg" alt="Headshot of Gabe Alencar" width="600" height="600" loading="lazy"></div>
+    <div>
+      <h1 class="pt">About me</h1>
+      <p style="margin-top:20px">I'm a senior studying engineering at Harvey Mudd College, graduating in May 2027, with a concentration in philosophy. I design digital hardware in SystemVerilog, write tests for RISC-V processors, and build embedded systems with FPGAs and microcontrollers. I'm most interested in embedded systems and RISC-V design.</p>
+      <p>In college I played on the Claremont-Mudd-Scripps Division III football team as a wide receiver. I grew up in Miami and speak English, Portuguese and Spanish. Outside class I'm usually building something, lately an e-mountain bike and a Bluetooth speaker.</p>
+      <p>I'm looking for full-time roles in embedded systems and RISC-V design, starting after I graduate in May 2027.</p>
+      <ul class="tl">
+        <li><b>Education</b><span>Harvey Mudd College, B.S. Engineering, August 2023 to May 2027, Dean's List. Concentration in philosophy.</span></li>
+        <li><b>Hardware design</b><span>SystemVerilog, SpinalHDL, Vivado, Lattice Radiant, ModelSim/Questa, Verilator, GTKWave, Altium, KiCad</span></li>
+        <li><b>Software</b><span>C/C++, Python, Java, MATLAB, Git, Linux/bash, SEGGER Embedded Studio, LaTeX</span></li>
+        <li><b>Protocols</b><span>AXI4, JTAG, SPI, I2C, UART, USB, Ethernet, TCP/IP</span></li>
+        <li><b>Lab and shop</b><span>Oscilloscope, logic analyzer, soldering, 3D printing, laser cutting, SolidWorks, lathe, mill</span></li>
+        <li><b>Coursework</b><span>Microprocessor-based Systems, System-on-Chip Design, Digital Electronics and Computer Engineering, Principles of Computer Science, Advanced Systems Engineering I and II, Electronic and Magnetic Circuits and Devices, Experimental Engineering, Management of Technical Enterprise</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="contact">
+<section class="band contact">
+  <div class="wrap">
+    <h1 class="pt">Let's talk</h1>
+    <p>I'm looking for full-time roles in embedded systems and RISC-V design after I graduate in May 2027, and I'm happy to talk through any of these projects.</p>
+    <div class="row">
+      <a class="btn main" href="https://www.linkedin.com/in/gabe-alencar/">LinkedIn</a>
+      <a class="btn" href="https://github.com/gabealencar">GitHub</a>
+    </div>
+  </div>
+</section>
+</div>
+
+</main>
+
+<footer><div class="wrap">© 2026 Gabe Alencar</div></footer>
+
+<script>
+{
+  const layers = [
+    {name:"ISA: RISC-V", kind:"on", note:"<b>Debug tests</b> for the official RISC-V architecture test suite."},
+    {name:"Microarchitecture", kind:"on", note:"<b>A RISC-V processor for quantum computing</b> that controls qubits on the HRL clinic, plus a 5-stage pipelined RV32I core with a branch predictor."},
+    {name:"RTL design", kind:"on", note:"<b>FFT pipeline and AES-128 core</b> in SystemVerilog, checked against reference models."},
+    {name:"FPGA implementation", kind:"on", note:"<b>A vector network analyzer on an RFSoC FPGA</b> for drone research, the HRL processor built on a high-end RFSoC, and a 512-point FFT on an iCE40."},
+    {name:"Embedded systems", kind:"on", note:"<b>Custom PCBs</b> and C and C++ firmware on STM32, ESP32, Teensy and Arduino, with SPI, I2S and DMA."}
+  ];
+  document.getElementById('layers').innerHTML = layers.map(l => `
+    <div class="layer ${l.kind}"><div class="slab"><span>${l.name}</span></div><p>${l.note}</p></div>`).join('');
+
+  const projects = [
+    {title:"Drone radio-telescope calibrator", meta:"RFSoC, hexacopter, GPS timing, 2025", status:"",
+     photos:[["drone.jpg","The hexacopter on a lab bench with six carbon-fiber arms and propellers"],
+             ["drone-electronics.jpg","Close-up of the flight controller, GPS boards and antennas mounted on the drone"],
+             ["ground-station.jpg","The ground station outdoors: a cart with a GPS antenna, the RFSoC board, a timing reference and laptops"],
+             ["rfsoc.jpg","The RFSoC 4x2 board mounted on wood with RF cables connected"],
+             ["cart.jpg","The finished aluminum-frame ground station cart with plywood shelves"],
+             ["cart-cad.jpg","The cart's 3D model in a CAD tool before it was built"]],
+     text:"Undergraduate research building a drone-mounted, RFSoC-based transmitter and receiver for calibrating radio astronomy telescopes, including a vector network analyzer that ran on the FPGA, plus a mobile ground station cart. I sized the hexacopter's batteries in simulation for a predicted 17 to 21 minutes of hover with the payload."},
+    {title:"Pipelined RISC-V processor", meta:"SystemVerilog, Verilator, ModelSim/Questa", status:"", art:svgCpu,
+     text:'A 5-stage pipelined RV32I processor with the Zicntr, Zihpm and Zmmul extensions, hardware performance counters and a backward-taken, forward-not-taken branch predictor.'},
+    {title:"Underwater robot with sensor fusion", meta:"Teensy, C++, MATLAB, January to April 2025", status:"",
+     photos:[["rov-held.jpg","The finished robot: a white PVC frame with three thrusters and a waterproof electronics box"],
+             ["rov-table.jpg","The robot on a table during ocean testing, wired to a laptop"],
+             ["rov-deploy.jpg","Deploying the robot from a kayak at Dana Point"],
+             ["rov-diagram.jpg","Labeled sketch of the design: three motors on the frame, a waterproof box with the second IMUs and pressure sensor, ballast and a force sensor at the bottom"]],
+     text:"An autonomous underwater vehicle that dives to set depths with proportional control. An extended Kalman filter fuses three IMUs and a pressure sensor, and passed a consistency test on both ocean deployments at Dana Point."},
+    {title:"Bluetooth speaker adapter", meta:"ESP32, I2S, May 2025", status:"",
+     photos:[["speaker-adapter.jpg","The adapter on a blue protoboard: an ESP32 dev board wired to a purple I2S amplifier board, with a capacitor and wiring"]],
+     text:"An ESP32 receives Bluetooth audio and streams it over I2S to an external DAC and amplifier board, all wired up on a protoboard."},
+    {title:"AES-128 hardware accelerator", meta:"iCE40 FPGA, SystemVerilog, October 2026", status:"", art:svgAes,
+     text:'A 128-bit AES encryption core. A microcontroller sends the plaintext and key over SPI and checks the result against the FIPS-197 test vector. I wrote the control logic, datapath and key expansion. <a href="https://gabealencar.github.io/hmc-e155-portfolio/">Lab write-up</a>'},
+    {title:"DIY Bluetooth speaker", meta:"Audio, enclosure, battery", status:"In progress",
+     photos:[["spk-front.jpg","Render of the tower speaker: a tall wooden cabinet with a handle, a control panel and four drivers down the front"],
+             ["spk-screen.jpg","Close-up render of the top panel with a small screen, a knob and a button"],
+             ["spk-exploded.jpg","Exploded render showing the cabinet panels, drivers and internal bracing"],
+             ["spk-rear.jpg","Render of the back of the cabinet with the bass port near the bottom"]],
+     text:'A portable speaker built from scratch, aiming for strong bass, long battery life and loud output in a small box.'}
+  ];
+  const small = [
+    ["Wi-Fi thermometer","An STM32 and ESP8266 serve a web page that shows the temperature and controls an LED","Oct 2026"],
+    ["Motor speed and direction","Interrupt-driven quadrature encoder reading on an STM32","Oct 2026"],
+    ["Microcontroller music player","Plays music through an LM386 amplifier with register-level drivers","Sep 2026"],
+    ["Keypad scanner","Debounced 4x4 keypad and multiplexed display in SystemVerilog","Sep 2026"],
+    ["Digital controller","Digital control of a second-order RC circuit on an Arduino","May 2026"],
+    ["Multicycle RISC-V processor","RV32I-subset processor in SystemVerilog","Dec 2025"],
+    ["Custom e-mountain bike","Chose parts for and assembled an e-bike capable of 50 mph","Jul 2025"],
+    ["Zipline optimizer","MATLAB model that picks cable tension and drop for the fastest safe ride","Spring 2025"],
+    ['<a href="https://github.com/GabeAlencar/poker-sim">Poker simulator</a>',"Monte Carlo Texas Hold'em odds in C++ with a Qt interface",""],
+    ['<a href="https://github.com/GabeAlencar/fileshare">Fileshare</a>',"File transfer between devices on a Tailscale network",""]
+  ];
+  document.getElementById('small').innerHTML = small.map(([t,d,w]) => `<div class="sm"><b>${t}</b><span>${d}</span>${w?`<i>${w}</i>`:''}</div>`).join('');
+  const gallery = (ph, i, fit) => `<div class="art photo${fit ? ' fit' : ''}"><img id="g${i}" src="images/${ph[0][0]}" alt="${ph[0][1]}" loading="lazy"></div>${ph.length > 1 ? `<div class="thumbs">${ph.map((p, k) => `<button type="button" data-g="g${i}" data-src="images/${p[0]}" data-alt="${p[1]}" aria-label="Show photo ${k + 1} of ${ph.length}"${k ? '' : ' aria-current="true"'}><img src="images/${p[0]}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}`;
+  document.getElementById('proj').innerHTML = projects.map((p, i) => `
+    <article class="proj">${p.photos ? gallery(p.photos, i, p.fit) : `<div class="art">${p.art}</div>`}<div class="meta">${p.meta}</div><h3>${p.title}</h3>${p.status ? `<span class="status">${p.status}</span>` : ''}<p>${p.text}</p></article>`).join('');
+  document.getElementById('proj').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-g]'); if (!b) return;
+    const img = document.getElementById(b.dataset.g); img.src = b.dataset.src; img.alt = b.dataset.alt;
+    b.parentElement.querySelectorAll('button').forEach((x) => x.removeAttribute('aria-current')); b.setAttribute('aria-current', 'true');
+  });
+}
+</script>
+<script>
+{
+  const root = document.documentElement;
+  const views = [...document.querySelectorAll('.view')];
+  const names = {home:'', projects:'Projects', experience:'Experience', resume:'Resume', about:'About', contact:'Contact'};
+  root.classList.add('routed');
+  const show = (first) => {
+    let id = location.hash.slice(1);
+    if (id === 'research') id = 'experience';
+    if (id === 'avipe') id = 'projects';
+    if (!(id in names)) id = 'home';
+    views.forEach((v) => v.classList.toggle('on', v.dataset.view === id));
+    document.querySelectorAll('nav a').forEach((a) => {
+      const t = a.getAttribute('href').slice(1);
+      if (t === id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.title = names[id] ? names[id] + ' | Gabe Alencar' : 'Gabe Alencar';
+    if (!first) {
+      window.scrollTo(0, 0);
+      const h = document.querySelector('.view.on h1');
+      if (h) { h.tabIndex = -1; h.focus({preventScroll: true}); }
+    }
+  };
+  addEventListener('hashchange', () => show(false));
+  show(true);
+}
+</script>
+<script src="vendor/three.min.js"></script>
+<script src="bg.js"></script>
+</body>
+</html>
