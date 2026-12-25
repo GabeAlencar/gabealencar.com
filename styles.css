@@ -257,3 +257,8 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .sheet li{margin:0}
 @media (max-width:640px){.sheet{font-size:14.5px}}
 .sheet h2,.sheet h3{text-shadow:none}
+
+.textpanel{background:rgba(11,15,21,.93);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.textpanel .small{margin-top:12px}
+.intro-text{max-width:720px;margin-top:20px}
+.intro-text p{margin:0}
