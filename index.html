@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261225d">
+<link rel="stylesheet" href="styles.css?v=20261225e">
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
@@ -158,6 +158,7 @@
       <a class="btn main" href="https://www.linkedin.com/in/gabe-alencar/">LinkedIn</a>
       <a class="btn main" href="https://github.com/GabeAlencar">GitHub</a>
     </div>
+    <div class="sheetfit" id="sheetfit">
     <article class="sheet" aria-label="Resume">
       <div class="rh"><h2>GABRIEL ALENCAR</h2><p><a href="mailto:gabe@gabealencar.com">gabe@gabealencar.com</a> | <a href="https://linkedin.com/in/gabe-alencar/">linkedin.com/in/gabe-alencar/</a> | <a href="https://github.com/GabeAlencar">github.com/GabeAlencar</a></p></div>
       <section><h3>Education</h3>
@@ -196,6 +197,7 @@
         <div class="re"><b>Student Athlete, Claremont-Mudd-Scripps Division III Football Team</b><span>August 2023 – Present</span></div>
       </section>
     </article>
+    </div>
   </div>
 </section>
 </div>
@@ -354,6 +356,24 @@
   addEventListener('hashchange', () => show(false));
   show(true);
 }
+</script>
+<script>
+// Resume: keep the page's desktop layout on narrow screens and scale the whole sheet down, like a PDF.
+(() => {
+  const fit = document.getElementById('sheetfit'), sheet = fit && fit.querySelector('.sheet');
+  if (!sheet) return;
+  const W = 880;
+  const size = () => {
+    const w = fit.clientWidth; if (!w) return;
+    const s = Math.min(1, w / W);
+    sheet.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+    fit.style.height = s < 1 ? Math.ceil(sheet.offsetHeight * s) + 'px' : '';
+  };
+  fit.classList.add('scaled');
+  addEventListener('resize', size); addEventListener('hashchange', () => setTimeout(size, 0));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(size);
+  addEventListener('load', size); size();
+})();
 </script>
 <script src="bg.js?v=20261225d"></script>
 </body>
