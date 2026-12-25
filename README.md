@@ -6,7 +6,7 @@ The site has separate pages (Home, Projects, Experience, Resume, About, Contact)
 
 - `index.html`: all page content
 - `styles.css`: styling
-- `bg.js`: the background animation (circuit traces, moving signals, floating chips) drawn with three.js. It holds still under reduced-motion settings and falls back to a plain grid without WebGL.
+- `bg.js`: the background animation (a close-up of a silicon die with three layers of metal wiring and moving signals) drawn with three.js. It holds still under reduced-motion settings and falls back to a plain grid without WebGL.
 - `vendor/three.min.js`: three.js r128, MIT licensed (license in `vendor/three-LICENSE.txt`)
 - `images/`: project photos and the logo
 - `CNAME`: serves the site at gabealencar.com
