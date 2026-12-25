@@ -256,3 +256,4 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .sheet ul{margin:0 0 3px;padding-left:1.5em;list-style:disc}
 .sheet li{margin:0}
 @media (max-width:640px){.sheet{font-size:14.5px}}
+.sheet h2,.sheet h3{text-shadow:none}
