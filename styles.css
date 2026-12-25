@@ -28,14 +28,15 @@ p{margin:0 0 1em;max-width:66ch}
 .band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
 
 /* ambient background animation (bg.js) */
-#bg{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-2;pointer-events:none;display:block;opacity:.88}
+#bg{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-2;pointer-events:none;display:block;opacity:.88;background:#05070a url(bg/wide.webp) center/cover no-repeat}
+@media (max-aspect-ratio:1/1){#bg{background-image:url(bg/tall.webp)}}
 @media (max-width:880px){#bg{opacity:.85}}
 /* keep text crisp over the scene: a soft local shade behind bare text, and a dark halo on it */
 .hero .copy{position:relative;isolation:isolate}
 .hero .copy::before{content:"";position:absolute;inset:-48px -80px;z-index:-1;background:radial-gradient(closest-side,rgba(5,7,10,.82),rgba(5,7,10,.55) 60%,rgba(5,7,10,0));pointer-events:none}
 h1,h2,h3,.hero .lede,.hero .role,.pt+p,.intro p{text-shadow:0 1px 2px rgba(5,7,10,.9),0 0 18px rgba(5,7,10,.85)}
 .tallframe #bg{position:absolute}
-.nogl #bg{display:none}
+
 .nogl body{background-image:linear-gradient(rgba(76,157,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(76,157,255,.06) 1px,transparent 1px);background-size:44px 44px}
 
 /* header */

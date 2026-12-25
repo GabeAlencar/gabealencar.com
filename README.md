@@ -6,8 +6,8 @@ The site has separate pages (Home, Projects, Experience, Resume, About, Contact)
 
 - `index.html`: all page content
 - `styles.css`: styling
-- `bg.js`: the background animation (a close-up of a silicon die with three layers of metal wiring and moving signals) drawn with three.js. It holds still under reduced-motion settings and falls back to a plain grid without WebGL.
-- `vendor/three.min.js`: three.js r128, MIT licensed (license in `vendor/three-LICENSE.txt`)
+- `bg.js` and `bg/`: the background. `bg/wide.webp` and `bg/tall.webp` are still renders of a silicon die close-up, and `bg.js` animates small light pulses along its wires on a 2D canvas (paths in `bg/*.json`). It holds still under reduced-motion settings.
+- `tools/`: `scene3d.js` is the three.js scene the renders come from; `node tools/render.js <out> <width> <height> <supersample>` re-renders it offline (needs the npm packages three@0.128, gl and @napi-rs/canvas, and an X display such as xvfb-run).
 - `images/`: project photos and the logo
 - `fonts/`: CMU Serif (Computer Modern), used on the Resume page, under the SIL Open Font License (`fonts/CMU-Serif-OFL.txt`)
 - `CNAME`: serves the site at gabealencar.com
