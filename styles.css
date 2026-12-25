@@ -144,11 +144,11 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .pagehead{padding-bottom:0}
 .back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:10px;font-weight:600;text-decoration:none}
 .back::before{content:"";width:9px;height:9px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:10px}
-.jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:28px}
-.jump a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:12px;background:rgba(11,15,21,.92);text-decoration:none;color:var(--ink);min-height:120px}
+.jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px;max-width:720px}
+.jump a{display:flex;align-items:center;justify-content:center;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:rgba(11,15,21,.92);text-decoration:none;color:var(--ink);min-height:46px}
 .jump a:hover{border-color:var(--cyandim)}
-.jump b{font:600 26px/1.1 "Barlow Condensed",sans-serif;color:var(--cyan)}
-.jump span{color:var(--soft);font-size:15px}
+.jump b{font:600 19px/1.1 "Barlow Condensed",sans-serif;color:var(--cyan)}
+
 .lead-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin-top:32px;padding:16px;border:1px solid var(--line);border-radius:16px;background:rgba(11,15,21,.92);color:var(--ink);text-decoration:none}
 .lead-card:hover{border-color:var(--cyandim)}
 .lead-card img{border-radius:10px;width:100%;height:auto;max-height:560px;object-fit:contain;background:#080b11}
@@ -234,3 +234,25 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
   .contact p{font-size:17px}
   .contact .row{flex-direction:column;align-items:stretch}
 }
+
+@media (max-width:640px){.jump{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Resume page: set like the LaTeX resume (11pt Computer Modern serif, bold small-caps section heads with a rule) */
+@font-face{font-family:"CMU Serif";src:url(fonts/cmu-serif-500-roman.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"CMU Serif";src:url(fonts/cmu-serif-700-roman.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"CMU Serif";src:url(fonts/cmu-serif-500-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+.sheet{font-family:"CMU Serif","Latin Modern Roman","Computer Modern",Georgia,serif;font-size:16px;line-height:1.3;color:#000;background:#fff;border-radius:6px;padding:clamp(18px,5vw,56px)}
+.sheet b{font-weight:700}
+.sheet a{color:inherit;text-decoration:none}
+.sheet a:hover{text-decoration:underline}
+.sheet .rh{margin-bottom:6px}
+.sheet .rh h2{font-family:inherit;font-weight:700;font-size:1.73em;letter-spacing:0;color:#000;line-height:1.1}
+.sheet .rh p{font-size:1em;color:#000;margin-top:4px}
+.sheet section{margin-top:10px}
+.sheet h3{font-family:inherit;font-size:1.09em;font-weight:700;font-variant:small-caps;letter-spacing:0;color:#000;line-height:1.2;border-bottom:.8px solid #000;padding-bottom:2px;margin:0 0 5px}
+.sheet .re{margin-top:4px;gap:0 12px}
+.sheet .re span{color:#000;font-size:1em}
+.sheet p{margin:0 0 1px}
+.sheet ul{margin:0 0 3px;padding-left:1.5em;list-style:disc}
+.sheet li{margin:0}
+@media (max-width:640px){.sheet{font-size:14.5px}}
