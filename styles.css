@@ -271,3 +271,4 @@ nav a[aria-current=page]{color:var(--cyan);background:var(--panel2)}
 .sheetfit.scaled .sheet{width:880px;max-width:none;padding:40px 44px 44px;transform-origin:0 0}
 .sheet .re{flex-wrap:nowrap;align-items:baseline}.sheet .re b{flex:0 1 auto;min-width:0}.sheet .re span{flex:none;white-space:nowrap}
 .sheet .re{gap:0 8px}
+.sheet h3{font-variant:normal}
